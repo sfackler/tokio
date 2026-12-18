@@ -62,6 +62,11 @@ path = "sync_notify.rs"
 harness = false
 
 [[bench]]
+name = "sync_cancellation_token"
+path = "sync_cancellation_token.rs"
+harness = false
+
+[[bench]]
 name = "sync_rwlock"
 path = "sync_rwlock.rs"
 harness = false
